@@ -28,13 +28,13 @@
 <table>
 <tr>
 <td align="center" width="50%">
-<a href="https://github.com/sekai-lyr/anime-ai"><img src="demo/anime-ai-demo.gif" width="320" alt="anime-ai" /></a><br/>
+<a href="https://github.com/sekai-lyr/anime-ai"><img src="demo/anime-ai-demo.webp" width="320" alt="anime-ai" /></a><br/>
 <b>🎬 anime-ai 动漫智能助手</b><br/>
 <sub>截图识番 · 角色识别 · RAG · TTS/ASR</sub><br/>
 <sup>Spring AI · ONNX · Redis</sup>
 </td>
 <td align="center" width="50%">
-<a href="https://github.com/sekai-lyr/sekai-form-ai"><img src="demo/sekai-form-ai-demo.gif" width="320" alt="sekai-form-ai" /></a><br/>
+<a href="https://github.com/sekai-lyr/sekai-form-ai"><img src="demo/sekai-form-ai-demo.webp" width="320" alt="sekai-form-ai" /></a><br/>
 <b>🤖 sekai-form-ai AI 表单</b><br/>
 <sub>意图识别 · 工具调用 · Live2D</sub><br/>
 <sup>Spring Boot · Thymeleaf · MyBatis</sup>
@@ -47,13 +47,13 @@
 <table>
 <tr>
 <td align="center" width="50%">
-<a href="https://github.com/sekai-lyr/sekai-duel"><img src="demo/sekai-duel-demo.gif" width="320" alt="sekai-duel" /></a><br/>
+<a href="https://github.com/sekai-lyr/sekai-duel"><img src="demo/sekai-duel-demo.webp" width="320" alt="sekai-duel" /></a><br/>
 <b>⚔️ sekai-duel 夜曲决斗</b><br/>
 <sub>游戏王规则 · WebSocket PvP 实时对战</sub><br/>
 <sup>Spring Boot · Godot 4 · 368 张卡牌</sup>
 </td>
 <td align="center" width="50%">
-<a href="https://github.com/sekai-lyr/lies-ten-years"><img src="demo/lies-ten-years-demo.gif" width="320" alt="lies-ten-years" /></a><br/>
+<a href="https://github.com/sekai-lyr/lies-ten-years"><img src="demo/lies-ten-years-demo.webp" width="320" alt="lies-ten-years" /></a><br/>
 <b>🌸 谎言十年 视觉小说</b><br/>
 <sub>多语言 · Android APK 发布</sub><br/>
 <sup>Ren'Py · AI 生成美术</sup>
@@ -61,13 +61,13 @@
 </tr>
 <tr>
 <td align="center" width="50%">
-<a href="https://github.com/sekai-lyr/sekai-2048"><img src="demo/sekai-2048-demo.gif" width="320" alt="sekai-2048" /></a><br/>
+<a href="https://github.com/sekai-lyr/sekai-2048"><img src="demo/sekai-2048-demo.webp" width="320" alt="sekai-2048" /></a><br/>
 <b>🎲 sekai-2048 角色合成</b><br/>
 <sub>VIP 订阅 · 云存档 · AI 教练</sub><br/>
 <sup>Spring Boot · Thymeleaf</sup>
 </td>
 <td align="center" width="50%">
-<a href="https://github.com/sekai-lyr/sekai-song-player"><img src="demo/sekai-song-player-demo.gif" width="320" alt="sekai-song-player" /></a><br/>
+<a href="https://github.com/sekai-lyr/sekai-song-player"><img src="demo/sekai-song-player-demo.webp" width="320" alt="sekai-song-player" /></a><br/>
 <b>🎵 sekai-song-player 播放器</b><br/>
 <sub>LRC 歌词同步 · 授权体系 · 商业化</sub><br/>
 <sup>Spring Boot · MyBatis</sup>
@@ -80,13 +80,13 @@
 <table>
 <tr>
 <td align="center" width="50%">
-<a href="https://github.com/sekai-lyr/sekai-memory-book"><img src="demo/sekai-memory-book-demo.gif" width="320" alt="sekai-memory-book" /></a><br/>
+<a href="https://github.com/sekai-lyr/sekai-memory-book"><img src="demo/sekai-memory-book-demo.webp" width="320" alt="sekai-memory-book" /></a><br/>
 <b>📚 sekai-memory-book 回忆录</b><br/>
 <sub>番剧/角色/台词 · 带盐哈希</sub><br/>
 <sup>Spring Boot · MyBatis</sup>
 </td>
 <td align="center" width="50%">
-<a href="https://github.com/sekai-lyr/sekai-fortune"><img src="demo/sekai-fortune-demo.gif" width="320" alt="sekai-fortune" /></a><br/>
+<a href="https://github.com/sekai-lyr/sekai-fortune"><img src="demo/sekai-fortune-demo.webp" width="320" alt="sekai-fortune" /></a><br/>
 <b>🎐 sekai-fortune 运势抽签</b><br/>
 <sub>会员收款闭环 · 后台审批</sub><br/>
 <sup>Spring Boot · MyBatis</sup>
@@ -94,13 +94,13 @@
 </tr>
 <tr>
 <td align="center" width="50%">
-<a href="https://github.com/sekai-lyr/english-word-learning"><img src="demo/english-word-learning-demo.gif" width="320" alt="english-word-learning" /></a><br/>
+<a href="https://github.com/sekai-lyr/english-word-learning"><img src="demo/english-word-learning-demo.webp" width="320" alt="english-word-learning" /></a><br/>
 <b>📖 english-word-learning 背词</b><br/>
 <sub>随机出题 · 错题本 · CSV 词库</sub><br/>
 <sup>Spring Boot JPA · Vue 3</sup>
 </td>
 <td align="center" width="50%">
-<a href="https://github.com/sekai-lyr/sekai-wallpaper"><img src="demo/sekai-wallpaper-demo.gif" width="320" alt="sekai-wallpaper" /></a><br/>
+<a href="https://github.com/sekai-lyr/sekai-wallpaper"><img src="demo/sekai-wallpaper-demo.webp" width="320" alt="sekai-wallpaper" /></a><br/>
 <b>🖼️ sekai-wallpaper 壁纸图库</b><br/>
 <sub>批量操作 · 运营看板</sub><br/>
 <sup>Spring Boot · Thymeleaf</sup>
@@ -108,13 +108,13 @@
 </tr>
 <tr>
 <td align="center" width="50%">
-<a href="https://github.com/sekai-lyr/sekai-learning"><img src="demo/sekai-learning-demo.gif" width="320" alt="sekai-learning" /></a><br/>
+<a href="https://github.com/sekai-lyr/sekai-learning"><img src="demo/sekai-learning-demo.webp" width="320" alt="sekai-learning" /></a><br/>
 <b>🎓 sekai-learning 学习平台</b><br/>
 <sub>游戏化 · 积分 · 社群</sub><br/>
 <sup>Spring Boot · Thymeleaf</sup>
 </td>
 <td align="center" width="50%">
-<a href="https://github.com/sekai-lyr/sekai-anime-video"><img src="demo/sekai-anime-video-demo.gif" width="320" alt="sekai-anime-video" /></a><br/>
+<a href="https://github.com/sekai-lyr/sekai-anime-video"><img src="demo/sekai-anime-video-demo.webp" width="320" alt="sekai-anime-video" /></a><br/>
 <b>🎬 sekai-anime-video 导航站</b><br/>
 <sub>站点聚合 · 跳转服务</sub><br/>
 <sup>Spring Boot · MyBatis</sup>
@@ -122,7 +122,7 @@
 </tr>
 <tr>
 <td align="center" width="50%">
-<a href="https://github.com/sekai-lyr/sekai-ebusiness"><img src="demo/sekai-ebusiness-demo.gif" width="320" alt="sekai-ebusiness" /></a><br/>
+<a href="https://github.com/sekai-lyr/sekai-ebusiness"><img src="demo/sekai-ebusiness-demo.webp" width="320" alt="sekai-ebusiness" /></a><br/>
 <b>🛒 sekai-ebusiness 电商后端</b><br/>
 <sub>分层架构最佳实践</sub><br/>
 <sup>Spring Boot · MyBatis</sup>
