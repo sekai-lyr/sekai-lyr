@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Hi there 👋, I'm Sekai</h1>
-<h3 align="center">🚀 全栈开发者 · 13 个完整开源项目的作者</h3>
+<h3 align="center">🚀 全栈开发者 · 14 个开源项目作者 · 🏆 CUMCM 数学建模省三</h3>
 <h4 align="center">Full-Stack Dev · Java / Spring Boot / Vue 3 / Godot / Ren'Py / AI</h4>
 
 <p align="center">
@@ -14,12 +14,13 @@
   <img src="https://img.shields.io/badge/Godot-4.7-blue" alt="Godot" />
   <img src="https://img.shields.io/badge/Ren'Py-8.x-ff69b4" alt="Ren'Py" />
   <img src="https://img.shields.io/badge/MySQL-8-4479A1" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Projects-13%20Open%20Source-2ea44f" alt="13 projects" />
+  <img src="https://img.shields.io/badge/Projects-14%20Open%20Source-2ea44f" alt="14 projects" />
+  <img src="https://img.shields.io/badge/%F0%9F%8F%86-CUMCM%20%E7%9C%81%E4%B8%89-gold" alt="award" />
 </p>
 
 ---
 
-## 🌟 13 个完整开源项目（全部可运行，全部 MIT）
+## 🌟 14 个开源项目（全部可运行，全部 MIT）
 
 > 不是 Demo，不是玩具——每个项目都是完整闭环：数据库 → 后端 → 前端 → 测试 → 部署说明。
 
@@ -130,7 +131,7 @@
 <td align="center" width="50%">
 <a href="https://github.com/sekai-lyr/sekai-product"><img src="https://img.shields.io/badge/📦-合集导航%20All%20Projects-2ea44f" alt="collection" /></a><br/><br/>
 <b>📦 sekai-product 合集</b><br/>
-<sub>13 个项目统一入口</sub><br/>
+<sub>14 个项目统一入口</sub><br/>
 <sup><a href="https://github.com/sekai-lyr/sekai-product">查看全部 →</a></sup>
 </td>
 </tr>
@@ -169,6 +170,14 @@ AI        Spring AI · RAG (SQLite VectorStore) · ONNX Runtime (CUDA) · 意图
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=sekai-lyr&theme=tokyonight" alt="streak" />
 </p>
 
+## 🏆 全国大学生数学建模竞赛（CUMCM）· 省级三等奖
+
+<a href="https://github.com/sekai-lyr/cumcm-math-modeling">
+  <img src="https://img.shields.io/badge/开源仓库-cumcm--math--modeling-gold?style=for-the-badge&logo=github" alt="cumcm" />
+</a>
+
+> **2026.A「药材的烘干问题」省三等奖** · 五年国赛（2022-2026）完整建模代码、结果图表与赛题数据全部开源：波浪能装置 ODE 模拟 → 定日镜场蒙特卡洛 → 板凳龙碰撞检测 → 光谱厚度反演 → 药材烘干插值重建。
+
 ## ✍️ Blog & Social
 
 - 📺 **B 站**：<https://space.bilibili.com/YOUR_ID>（实战开发全记录）
@@ -179,7 +188,7 @@ AI        Spring AI · RAG (SQLite VectorStore) · ONNX Runtime (CUDA) · 意图
 
 <p align="center">
   <b>如果这些项目对你有帮助，欢迎 Star ⭐ 和支持！</b><br/>
-  <sub>13 projects · MIT License · Made with ❤️ by Sekai</sub>
+  <sub>14 projects · MIT License · Made with ❤️ by Sekai</sub>
 </p>
 
 <p align="center">
