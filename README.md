@@ -7,7 +7,7 @@
 <h4 align="center">Full-Stack Dev · Java / Spring Boot / Vue 3 / Three.js / Godot 4 / Ren'Py / Spring AI</h4>
 
 <p align="center">
-  <a href="https://sekaisong.com/sekai/"><img src="https://img.shields.io/badge/🌐%20在线3D街区-sekaisong.com-ff69b4?style=for-the-badge" alt="Live 3D District" /></a>
+  <a href="https://sekaisong.com/sekai/?v=district2"><img src="https://img.shields.io/badge/🌐%20在线3D街区-sekaisong.com-ff69b4?style=for-the-badge" alt="Live 3D District" /></a>
   <a href="https://github.com/sekai-lyr/sekai-product"><img src="https://img.shields.io/badge/📦%20核心作品集-18%20Projects-10b981?style=for-the-badge&logo=github" alt="18 projects" /></a>
   <a href="https://github.com/sekai-lyr/cumcm-math-modeling"><img src="https://img.shields.io/badge/🏆%20CUMCM-省三等奖-f59e0b?style=for-the-badge" alt="award" /></a>
 </p>
@@ -21,14 +21,14 @@
   <img src="https://img.shields.io/badge/Godot-4.7-478cbf" alt="Godot" />
   <img src="https://img.shields.io/badge/Ren'Py-8.x-ff69b4" alt="Ren'Py" />
   <img src="https://img.shields.io/badge/Redis-Cache%20%26%20SSE-dc382d" alt="Redis" />
-  <img src="https://img.shields.io/badge/MySQL-8-4479A1" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Mobile-Android%20%26%20iOS-0ea5e9" alt="Mobile" />
 </p>
 
 ---
 
-## 🌟 18 个开源项目全景（全部可运行 · MIT）
+## 🌟 18 个开源项目全景（2026-12 最新版 · 全部 MIT）
 
-> 不是 Demo，不是玩具——每个项目都是完整闭环：数据库 → 后端 → 前端 → 测试 → 部署说明。  
+> 不是 Demo，不是玩具——每个项目都是完整闭环：数据库迁移 → 后端安全架构 → 前端/移动端 → 测试 → 部署说明。  
 > 全部源码统一收录于 **[sekai-lyr/sekai-product](https://github.com/sekai-lyr/sekai-product)**，在线 3D 街区入口：**[sekaisong.com/sekai](https://sekaisong.com/sekai/?v=district2)**。
 
 ### 🌐 3D 实景街区、世界引擎与实时监测
@@ -36,30 +36,30 @@
 <table>
 <tr>
 <td align="center" width="50%">
-<a href="https://github.com/sekai-lyr/sekai-product/tree/main/sekai-shibuya"><img src="demo/shibuya-crossing.png" width="320" alt="Sekai 涩谷 3D 城市漫游" /></a><br/>
-<b>🏙️ Sekai 涩谷 3D 城市漫游</b><br/>
-<sub>PLATEAU 真实 LOD2/LOD3 建筑道路 · 流式加载</sub><br/>
-<sup>Three.js · 3D Tiles · Draco WASM · <a href="https://sekaisong.com/sekai/">在线漫游 →</a></sup>
+<a href="https://github.com/sekai-lyr/sekai-product/tree/main/sekai-shibuya"><img src="demo/sekai-shibuya.webp" width="320" alt="Sekai 涩谷 3D 城市漫游与小型项目街区" /></a><br/>
+<b>🏙️ Sekai 涩谷 3D 城市 & 项目街区</b><br/>
+<sub>PLATEAU 41,809 栋真实建筑 · 7.1 MiB 轻量街区</sub><br/>
+<sup>Three.js · 3D Tiles · Draco · <a href="https://sekaisong.com/sekai/?v=district2">在线逛街 →</a></sup>
 </td>
 <td align="center" width="50%">
-<a href="https://github.com/sekai-lyr/sekai-product/tree/main/memory-17"><img src="demo/district-street.png" width="320" alt="Sekai 小型项目街区" /></a><br/>
-<b>🏮 Sekai 小型项目街区</b><br/>
-<sub>雷姆/拉姆双角色漫步 · 4 栋门店直达线上项目</sub><br/>
-<sup>Three.js · GLB 轻量街区 (7.1 MiB) · <a href="https://sekaisong.com/sekai/?v=district2">在线逛街 →</a></sup>
+<a href="https://github.com/sekai-lyr/sekai-product/tree/main/memory-18"><img src="demo/sekai-watch.webp" width="320" alt="Sekai Watch 实时问题监测与告警平台" /></a><br/>
+<b>📡 Sekai Watch · 实时监测告警与遥测</b><br/>
+<sub>SSE 实时分类日志台 · 5 类自动巡检 · 1Hz 哨兵遥测</sub><br/>
+<sup>Spring Boot · MySQL 8 · Redis · SSE</sup>
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
 <a href="https://github.com/sekai-lyr/sekai-product/tree/main/memory-15"><img src="demo/sekai-world-engine.webp" width="320" alt="Sekai World Engine & Nexus" /></a><br/>
 <b>🌌 Sekai World Engine & Nexus</b><br/>
-<sub>确定性世界引擎 · 记忆回廊 · 3D 开放世界原型</sub><br/>
+<sub>确定性可回放分支世界引擎 · 记忆回廊 3D 原型</sub><br/>
 <sup>Spring Boot 4 · Vue 3 · Three.js</sup>
 </td>
 <td align="center" width="50%">
-<a href="https://github.com/sekai-lyr/sekai-product/tree/main/memory-18"><img src="demo/district-overview.png" width="320" alt="Sekai Watch 实时监测平台" /></a><br/>
-<b>📡 Sekai Watch · 实时问题监测与告警</b><br/>
-<sub>五类目标自动巡检 · 缓存可观测 · 1Hz 哨兵遥测</sub><br/>
-<sup>Spring Boot · MySQL 8 · Redis · SSE</sup>
+<a href="https://github.com/sekai-lyr/sekai-product/tree/main/memory-17"><img src="demo/district-street.png" width="320" alt="Sekai 小型项目街区" /></a><br/>
+<b>🏮 Sekai 3D 街区发布包</b><br/>
+<sub>雷姆/拉姆双角色漫步 · 4 栋交互门店直达线上项目</sub><br/>
+<sup>Three.js · GLB · <a href="https://sekaisong.com/sekai/?v=district2">立即进入 →</a></sup>
 </td>
 </tr>
 </table>
@@ -71,14 +71,14 @@
 <td align="center" width="50%">
 <a href="https://github.com/sekai-lyr/sekai-product/tree/main/memory-14"><img src="demo/anime-ai.webp" width="320" alt="SekaiAI 多 Agent 助手平台" /></a><br/>
 <b>🎬 SekaiAI · 多 Agent 助手平台</b><br/>
-<sub>截图识番 · 角色识别 · 综合伙伴 / 绿意管家 / 远行向导</sub><br/>
-<sup>Spring AI · RAG · ONNX · TTS/ASR</sup>
+<sub>华为 ICT 大赛作品 · 三大隔离 Agent · 33 工具 + 三域 RAG</sub><br/>
+<sup>Spring AI · ONNX 重排 · 行程甘特图 · 华为云 RDS/DCS</sup>
 </td>
 <td align="center" width="50%">
-<a href="https://github.com/sekai-lyr/sekai-product/tree/main/memory-9"><img src="demo/sekai-form-ai.webp" width="320" alt="SekaiForm AI 表单" /></a><br/>
-<b>📝 SekaiForm · AI 对话表单</b><br/>
-<sub>意图识别 · 工具调用 · Live2D 角色交互</sub><br/>
-<sup>Spring Boot · Thymeleaf · MyBatis</sup>
+<a href="https://github.com/sekai-lyr/sekai-product/tree/main/memory-9"><img src="demo/sekai-form-ai.webp" width="320" alt="SekaiForm 多模态 AI 表单" /></a><br/>
+<b>📝 SekaiForm · 多模态 AI 表单</b><br/>
+<sub>ASR 语音识别 · TTS 合成 · 生图工具 · Live2D 角色绑定</sub><br/>
+<sup>Spring Boot · SecretCipher · 多 LLM 渠道</sup>
 </td>
 </tr>
 </table>
@@ -90,8 +90,8 @@
 <td align="center" width="50%">
 <a href="https://github.com/sekai-lyr/sekai-product/tree/main/memory-11"><img src="demo/sekai-duel.webp" width="320" alt="Sekai Duel 夜曲决斗" /></a><br/>
 <b>⚔️ Sekai Duel · 夜曲决斗</b><br/>
-<sub>游戏王规则引擎 · WebSocket 实时 PvP 对战</sub><br/>
-<sup>Spring Boot · Godot 4 · 卡牌生成管线</sup>
+<sub>美术商店 · 招募卡池 · 独立卡牌规则引擎 · WebSocket PvP</sub><br/>
+<sup>Spring Boot · Godot 4.7 · AI 卡面重绘管线</sup>
 </td>
 <td align="center" width="50%">
 <a href="https://github.com/sekai-lyr/sekai-product/tree/main/memory-13"><img src="demo/lies-ten-years.webp" width="320" alt="谎言十年视觉小说" /></a><br/>
@@ -104,14 +104,14 @@
 <td align="center" width="50%">
 <a href="https://github.com/sekai-lyr/sekai-product/tree/main/memory-6"><img src="demo/sekai-2048.webp" width="320" alt="Sekai 2048" /></a><br/>
 <b>🎲 Sekai 2048 · 角色合成</b><br/>
-<sub>VIP 订阅 · 云存档 · AI 教练</sub><br/>
+<sub>原创角色图鉴 · VIP 云存档 · AI 教练 · 防爆破限流</sub><br/>
 <sup>Spring Boot · Thymeleaf</sup>
 </td>
 <td align="center" width="50%">
 <a href="https://github.com/sekai-lyr/sekai-product/tree/main/memory-5"><img src="demo/sekai-song-player.webp" width="320" alt="Sekai Song Player" /></a><br/>
 <b>🎵 Sekai Song Player · 音乐播放器</b><br/>
-<sub>LRC 歌词同步 · 网易云分享解析 · Android/iOS 端</sub><br/>
-<sup>Spring Boot · MyBatis · 授权体系</sup>
+<sub>Android/iOS 双端 · WebGL 可视化舞台 · LRC 同步</sub><br/>
+<sup>Spring Boot · Flyway · SwiftUI · Gradle</sup>
 </td>
 </tr>
 </table>
@@ -123,56 +123,56 @@
 <td align="center" width="50%">
 <a href="https://github.com/sekai-lyr/sekai-product/tree/main/memory-1"><img src="demo/sekai-data-object.webp" width="320" alt="Sekai Data Object" /></a><br/>
 <b>📊 Sekai Data Object · 动漫数据中心</b><br/>
-<sub>作品/角色/台词全链路管理 · Spring Security 加固</sub><br/>
-<sup>Spring Boot · MyBatis · Thymeleaf</sup>
+<sub>200 番剧 / 1.1 万角色 / 7,920 台词 · Spring Security 加固</sub><br/>
+<sup>Spring Boot · MyBatis · BCrypt</sup>
 </td>
 <td align="center" width="50%">
 <a href="https://github.com/sekai-lyr/sekai-product/tree/main/memory-3"><img src="demo/sekai-memory-book.webp" width="320" alt="Sekai Memory Book" /></a><br/>
 <b>📔 Sekai Memory Book · 二次元回忆录</b><br/>
-<sub>番剧/角色/台词收藏 · 带盐哈希 · Android 端</sub><br/>
-<sup>Spring Boot · MyBatis</sup>
+<sub>1.3 万番剧索引 · Spring Security 7 · 31 页 PWA & Android</sub><br/>
+<sup>Spring Boot · Flyway 11 · SSRF 防护</sup>
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
 <a href="https://github.com/sekai-lyr/sekai-product/tree/main/memory-4"><img src="demo/sekai-fortune.webp" width="320" alt="Sekai Fortune" /></a><br/>
 <b>🎋 Sekai Fortune · 角色运势抽签</b><br/>
-<sub>会员闭环 · 后台审批 · 环境变量配置</sub><br/>
-<sup>Spring Boot · MyBatis</sup>
+<sub>三连抽仪式 · 自定义大转盘 · 分享卡 · 会员闭环</sub><br/>
+<sup>Spring Boot · MyBatis · ImageUrlPolicy</sup>
 </td>
 <td align="center" width="50%">
 <a href="https://github.com/sekai-lyr/sekai-product/tree/main/memory-8"><img src="demo/english-word-learning.webp" width="320" alt="English Word Learning" /></a><br/>
 <b>📖 English Word Learning · 单词学习</b><br/>
-<sub>随机出题 · 智能错题本 · CSV 词库</sub><br/>
-<sup>Spring Data JPA · Vue 3</sup>
+<sub>CET-6/ECDICT 词库 · Pro 模考阅读 · 智能错题本</sub><br/>
+<sup>Spring Data JPA · Vue 3 · JWT</sup>
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
 <a href="https://github.com/sekai-lyr/sekai-product/tree/main/memory-7"><img src="demo/sekai-wallpaper.webp" width="320" alt="Sekai Picture Wallpaper" /></a><br/>
 <b>🖼️ Sekai Picture Wallpaper · 壁纸图库</b><br/>
-<sub>多维筛选 · 批量操作 · 运营看板</sub><br/>
-<sup>Spring Boot · Thymeleaf</sup>
+<sub>色彩/比例筛选 · 运营看板 · 防爆破 + 完整单测</sub><br/>
+<sup>Spring Boot · Thymeleaf · BCrypt</sup>
 </td>
 <td align="center" width="50%">
 <a href="https://github.com/sekai-lyr/sekai-product/tree/main/memory-12"><img src="demo/sekai-learning.webp" width="320" alt="SekaiLearning" /></a><br/>
 <b>🎓 SekaiLearning · 游戏化学习平台</b><br/>
-<sub>闯关课程 · 积分成就 · 学习社群</sub><br/>
-<sup>Spring Boot · Thymeleaf</sup>
+<sub>71 门课 × 100 节 SVG 图解 · 每日任务 · 等级成长</sub><br/>
+<sup>Spring Boot · Thymeleaf · MyBatis</sup>
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
 <a href="https://github.com/sekai-lyr/sekai-product/tree/main/memory-10"><img src="demo/sekai-anime-video.webp" width="320" alt="SekaiAnimeVideo" /></a><br/>
 <b>📺 SekaiAnimeVideo · 动漫导航站</b><br/>
-<sub>番剧站点聚合 · 分类收藏 · 代理检索</sub><br/>
-<sup>Spring Boot · MyBatis</sup>
+<sub>站点聚合 · 鉴权反代 · SafeDns SSRF 防护</sub><br/>
+<sup>Spring Boot · MyBatis · PBKDF2</sup>
 </td>
 <td align="center" width="50%">
 <a href="https://github.com/sekai-lyr/sekai-product/tree/main/memory-2"><img src="demo/sekai-ebusiness.webp" width="320" alt="Sekai eBusiness" /></a><br/>
 <b>🛒 Sekai eBusiness · 二次元电商</b><br/>
-<sub>标准分层架构 · 完整商品与订单流程</sub><br/>
-<sup>Spring Boot · MyBatis</sup>
+<sub>1,000+ Booth 商品 · 标准分层 · JavaFX 桌面端</sub><br/>
+<sup>Spring Boot 4 · MyBatis · BCrypt</sup>
 </td>
 </tr>
 </table>
@@ -188,19 +188,19 @@
 ## 🧰 Tech Stack
 
 ```text
-后端架构    Java 17 / 21 · Spring Boot 3 & 4 · Spring Security · MyBatis · Spring Data JPA
-前端与 3D   Vue 3 · Thymeleaf · Three.js · 3D Tiles (Draco / GLB) · Live2D · Canvas
-实时与缓存  WebSocket (PvP 中继) · SSE (实时监测推送) · Redis (缓存可观测 / 防风暴锁)
-AI 与多模态 Spring AI · RAG (SQLite VectorStore) · ONNX Runtime (CUDA) · 识番/识图 · TTS / ASR
-游戏引擎    Godot 4.7 (GDScript + Live2D) · Ren'Py 8 · 游戏王规则引擎
-数据与构建  MySQL 8 · H2 · SQLite · Maven · Node.js / Vite · Python 资产管线
+后端架构    Java 17 / 21 · Spring Boot 3 & 4 · Spring Security 6 & 7 · MyBatis · Spring Data JPA · Flyway
+前端与 3D   Vue 3 · Thymeleaf · Three.js · 3D Tiles (Draco / GLB) · Live2D · WebGL / Canvas
+实时与缓存  WebSocket (PvP 中继) · SSE (实时监测与日志流) · Redis (缓存可观测 / 防风暴锁)
+AI 与多模态 Spring AI · 三域 RAG (SQLite + ONNX 重排) · 识番/识图 · ASR / TTS · 多 Agent
+游戏与移动  Godot 4.7 (GDScript + Live2D) · Ren'Py 8 · Android (Gradle) · iOS (SwiftUI) · JavaFX
+数据与构建  MySQL 8 · H2 · SQLite · Maven · Node.js / Vite · Python 资产管线 · Docker
 ```
 
 ## 🧭 About Me
 
 - 🚀 全栈开发者，从电商 CRUD、实时监测运维，到 3D 实景街区漫游、PvP 卡牌对战与多 Agent AI 均亲手落地
-- 🎮 技术栈横跨 **Web 全栈 · 3D 交互 · 游戏开发 · AI 应用**
-- 🛠️ 信奉「每个项目都是完整闭环」：数据库 → 后端 → 前端 → 测试 → 部署说明
+- 🎮 技术栈横跨 **Web 全栈 · 3D 交互 · 移动双端 · 游戏开发 · AI 应用**
+- 🛠️ 信奉「每个项目都是完整闭环」：数据库迁移 → 安全后端 → 前端/移动端 → 自动化测试 → 部署说明
 - 💰 重视工程化与商业化落地：会员体系、授权码、运营看板、缓存可观测与自动巡检告警
 
 ## 📈 GitHub Stats
