@@ -190,11 +190,6 @@
 | 仓库 | 定位 | 核心亮点 |
 |---|---|---|
 | **[🌿 plant-agent](https://github.com/sekai-lyr/plant-agent)** | 微信 ILink × AI 宠物/绿植护理助手 | Spring Boot 3.5 + Spring AI + DeepSeek + SQLite RAG + 8 工具编排 + 六层解耦架构 |
-| **[🎨 Sekai_Html](https://github.com/sekai-lyr/Sekai_Html)** | 3D 前端交互与 Python 特效演出 | **60 个 Three.js/WebGL 交互页面** + **18 个 Python 实时粒子/手势特效演出** |
-| **[📊 Sekai_PPT](https://github.com/sekai-lyr/Sekai_PPT)** | 创意动效 PPT 代码生成库 | **17 套动效模板（204 页正文）** · Python 一键生成 + PowerPoint 原生 Morph 平滑切换 |
-| **[🎬 Sekai_VideoEdit](https://github.com/sekai-lyr/Sekai_VideoEdit)** | 程序化动漫视频剪辑工程 | **37 套 1080p/30fps 卡点工程** + 唯一镜头防重复审计 + `_插件源码` 复用模板 |
-| **[🎞️ Sekai_MV](https://github.com/sekai-lyr/Sekai_MV)** | 《2027 星降的海》AI 动漫 MV 管线 | Whisper 歌词 + 24fps 口型同步 + 三角色设定集 + Wan VACE 渲染与 1080p 成片 |
-| **[🖼️ Sekai_Picture](https://github.com/sekai-lyr/Sekai_Picture)** | AI 生图提示词与元数据工程库 | 370 份 JSON/JSONL 提示词清单与资产完整性自动化审计脚本 |
 | **[🤖 Deepseek-Harness](https://github.com/sekai-lyr/Deepseek-Harness)** | DeepSeek AI Agent Harness 框架 | TypeScript 全栈 Agent 运行时、CLI/Web/评测与工具链工程 |
 | **[🪟 Windows-MCP-Plugin](https://github.com/sekai-lyr/Windows-MCP-Plugin)** | Windows 桌面自动化 MCP 插件 | 标准 MCP 协议桌面操控插件与自动化连通性验证套件 |
 | **[⚡ Sekai_STM32](https://github.com/sekai-lyr/Sekai_STM32)** | STM32 HAL 库嵌入式外设实战 | 15 个递进工程：GPIO / 中断 / UART / SPI / I2C / PWM / 编码器 / ADC |
