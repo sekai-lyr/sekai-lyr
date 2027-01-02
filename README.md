@@ -201,7 +201,6 @@
 | **[⚡ Sekai_STM32](https://github.com/sekai-lyr/Sekai_STM32)** | STM32 HAL 库嵌入式外设实战 | 15 个递进工程：GPIO / 中断 / UART / SPI / I2C / PWM / 编码器 / ADC |
 | **[🏆 lanqiao-competition](https://github.com/sekai-lyr/lanqiao-competition)** | 蓝桥杯嵌入式/单片机竞赛合集 | 一、二阶段完整实验代码、外设驱动与 Proteus 仿真工程 |
 | **[📐 mcm-math-modeling](https://github.com/sekai-lyr/mcm-math-modeling)** | 美国大学生数学建模竞赛作品集 | 美赛建模代码、仿真验证与可视化图表（与国赛 `cumcm-math-modeling` 互补） |
-| **[💻 Sekai_YKD](https://github.com/sekai-lyr/Sekai_YKD)** | 全栈系统化实战工程合集 | Java / Spring Boot / Go + Vue 3 团队项目与 P2–P5 全阶段工程 |
 
 ---
 
