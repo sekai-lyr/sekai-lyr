@@ -191,7 +191,6 @@
 |---|---|---|
 | **[🌿 plant-agent](https://github.com/sekai-lyr/plant-agent)** | 微信 ILink × AI 宠物/绿植护理助手 | Spring Boot 3.5 + Spring AI + DeepSeek + SQLite RAG + 8 工具编排 + 六层解耦架构 |
 | **[🎨 Sekai_Html](https://github.com/sekai-lyr/Sekai_Html)** | 3D 前端交互与 Python 特效演出 | **60 个 Three.js/WebGL 交互页面** + **18 个 Python 实时粒子/手势特效演出** |
-| **[🐾 Sekai_DesktopPet](https://github.com/sekai-lyr/Sekai_DesktopPet)** | 二次元桌面宠物源码合集 | 结衣（C#/Live2D）、RE0 雷姆（Electron+Live2D）、蓝色大肥鱼（.NET 三端 + MCP/OCR Agent） |
 | **[📊 Sekai_PPT](https://github.com/sekai-lyr/Sekai_PPT)** | 创意动效 PPT 代码生成库 | **17 套动效模板（204 页正文）** · Python 一键生成 + PowerPoint 原生 Morph 平滑切换 |
 | **[🎬 Sekai_VideoEdit](https://github.com/sekai-lyr/Sekai_VideoEdit)** | 程序化动漫视频剪辑工程 | **37 套 1080p/30fps 卡点工程** + 唯一镜头防重复审计 + `_插件源码` 复用模板 |
 | **[🎞️ Sekai_MV](https://github.com/sekai-lyr/Sekai_MV)** | 《2027 星降的海》AI 动漫 MV 管线 | Whisper 歌词 + 24fps 口型同步 + 三角色设定集 + Wan VACE 渲染与 1080p 成片 |
